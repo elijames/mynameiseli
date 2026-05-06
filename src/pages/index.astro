@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="My Name Is Eli">
+  <!-- Hero: black space scene -->
+  <section
+    class="relative w-full overflow-hidden bg-black text-white"
+    style="height: clamp(560px, 59vw, 856px);"
+  >
+    <!-- Nav -->
+    <nav class="relative z-20 mx-auto flex max-w-[1180px] items-baseline justify-between px-6 pt-8 md:px-10">
+      <a href="/" class="font-display text-4xl leading-none">Eli Lennox</a>
+      <ul class="flex gap-8 text-2xl">
+        <li><a href="/engraving" class="hover:underline">Engraving</a></li>
+        <li><a href="/art" class="hover:underline">Art</a></li>
+        <li><a href="/code" class="hover:underline">Code Stuff</a></li>
+      </ul>
+    </nav>
+
+    <!-- Star field -->
+    <img
+      src="/images/stars.png"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-90"
+    />
+
+    <!-- Nebula behind astronaut -->
+    <img
+      src="/images/nebula.png"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none absolute -top-8 right-[-8%] w-[70%] max-w-[1100px] -rotate-3 opacity-75 mix-blend-screen"
+    />
+
+    <!-- Astronaut -->
+    <img
+      src="/images/astronaut.png"
+      alt="Astronaut floating in space"
+      class="pointer-events-none absolute right-[2%] top-[10%] w-[42%] max-w-[600px]"
+    />
+
+    <!-- Headline copy -->
+    <div class="relative z-10 mx-auto h-full max-w-[1180px] px-6 md:px-10">
+      <div class="flex h-full flex-col justify-start pt-[35%] md:pt-[20%] lg:pt-[18%]">
+        <h1 class="font-display text-[clamp(2rem,4.5vw,3rem)] leading-none">
+          Get ready to blast-off!
+        </h1>
+        <p class="mt-12 font-sans text-[clamp(1.125rem,2vw,1.75rem)] leading-tight">
+          Well, not really. We&rsquo;re just chillin.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Spacer between sections -->
+  <div class="h-24 md:h-40 lg:h-56 bg-white"></div>
+
+  <!-- Resurrection section: white -->
+  <section class="bg-white">
+    <div class="mx-auto max-w-[1180px] px-6 md:px-10 pb-24 md:pb-40">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 items-center">
+        <!-- Text column -->
+        <div class="flex flex-col gap-10 md:max-w-[560px]">
+          <div class="flex flex-col gap-7">
+            <h2 class="font-display text-[clamp(1.75rem,3vw,2.25rem)] leading-none">
+              This isn&rsquo;t recycling&mdash;<br />it&rsquo;s resurrection.
+            </h2>
+            <p class="font-sans text-base leading-[1.445] max-w-[560px]">
+              They say one man&rsquo;s trash is another man&rsquo;s treasure, but they&rsquo;ve got it all wrong.
+              It&rsquo;s not about finding treasure; it&rsquo;s about seeing the raw, unapologetic truth of what
+              we discard. I don&rsquo;t look for beauty, I force it out of the broken, the discarded, the
+              forgotten. From shattered glass to rusted metal, the journey is about bending the
+              world to my will, transforming waste into a testament of defiant creation.
+            </p>
+          </div>
+          <a
+            href="/art"
+            class="font-sans text-2xl tracking-wide hover:underline self-start"
+          >
+            SEE MY ART &rarr;
+          </a>
+        </div>
+
+        <!-- Image column -->
+        <div class="order-first md:order-last">
+          <img
+            src="/images/flowers.png"
+            alt="Collage of flowers and broken glass"
+            class="w-full h-auto object-contain"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
